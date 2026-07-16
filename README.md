@@ -43,20 +43,7 @@ The dashboard provides a clear view of financial performance through interactive
 ```
 FPA_Dashboard_Model.xlsx
 README.md
-Images/
 ```
-
----
-
-## Preview
-
-*(Add screenshots of your dashboard here)*
-
-```markdown
-![Dashboard](Images/dashboard.png)
-```
-
----
 
 ## Disclaimer
 
